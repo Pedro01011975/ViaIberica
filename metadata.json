@@ -1,0 +1,6 @@
+{
+  "name": "ViaIbérica",
+  "description": "Navegação comunitária, rotas com trânsito em tempo real e alertas rodoviários para Portugal e Espanha.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
